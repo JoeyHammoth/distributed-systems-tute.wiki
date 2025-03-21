@@ -29,3 +29,11 @@ In a single threaded program, there is a start and end, where the thread refers 
 ## Single and Multithreaded Processes 
 Threads are light weight processes within a process. 
 
+# Lecture 6
+Threads are used to perform parallelism and concurrent execution of independent tasks or operations, implementation of reactive user interfaces, non blocking IO operations, etc. 
+
+## Defining Threads 
+The moment a request is received, a new thread is created. Main thread is the driver thread that creates worker threads and keeps on waiting new requests. A thread is a piece of code that runs concurrently with other threads. The piece of code can be a function or many functions. Each thread is a statically ordered sequence of instructions. Threads are used to express concurrency on both single and multiprocessors machines. Programming a task having multiple threads of control is called multithreading or multithreaded programming. 
+
+## Java Threads
+Java has support for multithreading, synchronization, thread scheduling and inter-thread comm which includes currentThread, yield, etc. Garbage collector is a low priority thread. Threading mechanism is creating a class that extends the Thread class or creating a class that implements the Runnable interface. 
